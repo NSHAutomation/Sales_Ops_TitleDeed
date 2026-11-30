@@ -75,6 +75,8 @@
       <x:String>UiPath.Shared.Activities.Utils</x:String>
       <x:String>UiPath.Mail.Outlook.Activities</x:String>
       <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Shared.Telemetry</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -152,7 +154,7 @@
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="dld_2_0_FinalPayment" sap:VirtualizedContainerService.HintSize="1877,10012" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="dld_2_0_FinalPayment" sap:VirtualizedContainerService.HintSize="1469,11536" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Int32" Default="0" Name="currentNumber" />
       <Variable x:TypeArguments="sd:DataTable" Name="dt_DLD_OwnerDetails" />
@@ -166,28 +168,28 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Sequence-Final Payment" sap:VirtualizedContainerService.HintSize="794,9989" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="Sequence-Final Payment" sap:VirtualizedContainerService.HintSize="830,11513" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <TryCatch DisplayName="Try Catch-Final Payment" sap:VirtualizedContainerService.HintSize="760,9906" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch DisplayName="Try Catch-Final Payment" sap:VirtualizedContainerService.HintSize="796,11430" sap2010:WorkflowViewState.IdRef="TryCatch_1">
         <TryCatch.Try>
-          <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="758,9286" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="794,10810" sap2010:WorkflowViewState.IdRef="Sequence_3">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:BuildDataTable DataTable="[dt_OwnerDetails]" DisplayName="Build Data Table-Data Table for sf owner details" sap:VirtualizedContainerService.HintSize="724,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Account_x0020_Name&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Passport_x0020_Number&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Passport_x0020_Expiry_x0020_Date&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Date_x0020_of_x0020_Birth&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Nationality&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Shares_x0020_Allocated&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
-            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="DLD 2.0" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="724,9134" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V2">
+            <ui:BuildDataTable DataTable="[dt_OwnerDetails]" DisplayName="Build Data Table-Data Table for sf owner details" sap:VirtualizedContainerService.HintSize="760,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Account_x0020_Name&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Passport_x0020_Number&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Passport_x0020_Expiry_x0020_Date&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Date_x0020_of_x0020_Birth&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Nationality&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;                &lt;xs:element name=&quot;Shares_x0020_Allocated&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="DLD 2.0" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="760,10658" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V2">
               <uix:NApplicationCard.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="722,8939" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="758,10463" sap2010:WorkflowViewState.IdRef="Sequence_6">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:String" Name="completeDelayedSellFee" />
                       <Variable x:TypeArguments="x:String" Name="otherFee" />
@@ -197,7 +199,7 @@
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="724,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
                       <ui:CommentOut.Body>
                         <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,108" sap2010:WorkflowViewState.IdRef="Sequence_10">
                           <sap:WorkflowViewStateService.ViewState>
@@ -222,7 +224,7 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:CommentOut>
-                    <uix:NExtractDataGeneric x:TypeArguments="sd:DataTable" ContinueOnError="True" DisplayName="Extract Table Data 'Owner Details'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Owner Details'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[dt_DLD_OwnerDetails]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,57" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                    <uix:NExtractDataGeneric x:TypeArguments="sd:DataTable" ContinueOnError="True" DisplayName="Extract Table Data 'Owner Details'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Owner Details'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[dt_DLD_OwnerDetails]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,57" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" InteractionMode="DebuggerApi" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                       <uix:NExtractDataGeneric.Target>
                         <uix:TargetAnchorable BrowserURL="https://oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale?id=eqdldwlq5x3z3e8hho8o054u" DesignTimeRectangle="8, 129, 1920, 919" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BODY' /&gt;" Guid="22e61b60-aafb-4efb-a0e7-ec8820c9c5f7" InformativeScreenshot="5442806850c691c79a5d80c0c0949750.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='OQood' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]" />
                       </uix:NExtractDataGeneric.Target>
@@ -234,7 +236,7 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </uix:NExtractDataGeneric>
-                    <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll-Request Fee" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                    <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll-Request Fee" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_2" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                       <uix:NMouseScroll.SearchedElement>
                         <uix:SearchedElement>
                           <uix:SearchedElement.InUiElement>
@@ -252,17 +254,17 @@
                         </uix:SearchedElement>
                       </uix:NMouseScroll.SearchedElement>
                     </uix:NMouseScroll>
-                    <uix:NGetText DisplayName="Get Text 'Complete Delayed Sell Fee'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[completeDelayedSellFee]" Version="V5">
+                    <uix:NGetText DisplayName="Get Text 'Complete Delayed Sell Fee'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[completeDelayedSellFee]" Version="V5">
                       <uix:NGetText.Target>
                         <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="Z3tUc3J6Fk6PXButm7yyzw" DesignTimeRectangle="1755, 413, 47, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' visibleinnertext='Complete Delayed Sell*' /&gt;&lt;webctrl tag='P' aaname='*' /&gt;" Guid="944b9058-45de-4bb3-ae74-5fbd1ade7b5c" InformativeScreenshot="89de706cb5816468537946ae92b3709d.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/D84igRvIVESKUNRnotzUiw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                       </uix:NGetText.Target>
                     </uix:NGetText>
-                    <uix:NGetText DisplayName="Get Text 'Other Fee'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,143" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[otherFee]" Version="V5">
+                    <uix:NGetText DisplayName="Get Text 'Other Fee'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="724,143" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[otherFee]" Version="V5">
                       <uix:NGetText.Target>
                         <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="Ug4mxyNPXk-JOuZKYzH_fw" DesignTimeRectangle="1755, 605, 47, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' class='flex flex-col gap-4 w-full' visibleinnertext='Other Fees*' /&gt;&lt;webctrl tag='P' aaname='*' /&gt;" Guid="ebfbfe42-05e6-49bf-89a1-5d1544d1db14" InformativeScreenshot="6ea8bff76a2e5945129fcfcc86263777.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/e1KAWeSZCkWMgYZXaK09OQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                       </uix:NGetText.Target>
                     </uix:NGetText>
-                    <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim result As New DataTable(&quot;Owners&quot;)&#xA;Dim cols() As String = {&quot;Account Name&quot;, &quot;Passport Number&quot;, &quot;Passport Expiry Date&quot;, &quot;EID Number&quot;, &quot;EID Expire Date&quot;, &quot;Date of Birth&quot;, &quot;Nationality&quot;}&#xA;For Each c As String In cols&#xA;    result.Columns.Add(c, GetType(String))&#xA;Next&#xA;&#xA;' Label in the page -&gt; column name in the DataTable&#xA;Dim map As New Dictionary(Of String, String)(StringComparer.OrdinalIgnoreCase)&#xA;map(&quot;Passport Number&quot;) = &quot;Passport Number&quot;&#xA;map(&quot;Passport Expiry Date&quot;) = &quot;Passport Expiry Date&quot;&#xA;map(&quot;EID Number&quot;) = &quot;EID Number&quot;&#xA;map(&quot;EID Expiry Date&quot;) = &quot;EID Expire Date&quot;&#xA;map(&quot;EID Expire Date&quot;) = &quot;EID Expire Date&quot;&#xA;map(&quot;Date of Birth&quot;) = &quot;Date of Birth&quot;&#xA;map(&quot;Nationality&quot;) = &quot;Nationality&quot;&#xA;&#xA;Dim currentRow As DataRow = Nothing&#xA;&#xA;For Each r As DataRow In io_dt.Rows&#xA;    Dim txt As String = &quot;&quot;&#xA;    If Not IsDBNull(r(0)) AndAlso r(0) IsNot Nothing Then txt = r(0).ToString().Trim()&#xA;&#xA;    If txt = &quot;&quot; OrElse txt.Equals(&quot;Owner Details&quot;, StringComparison.OrdinalIgnoreCase) Then Continue For&#xA;&#xA;    Dim lines() As String = txt.Split(New String() {vbCrLf, vbLf, vbCr}, StringSplitOptions.None)&#xA;    For i As Integer = 0 To lines.Length - 1&#xA;        lines(i) = lines(i).Trim()&#xA;    Next&#xA;&#xA;    ' Participant Number is still used here to recognise the details block, but it is not stored&#xA;    Dim isLabelBlock As Boolean = lines.Length &gt;= 2 AndAlso _&#xA;        (lines(0).Equals(&quot;Participant Number&quot;, StringComparison.OrdinalIgnoreCase) OrElse _&#xA;         lines(0).Equals(&quot;Shares Allocated&quot;, StringComparison.OrdinalIgnoreCase))&#xA;&#xA;    If Not isLabelBlock Then&#xA;        ' Name block -&gt; new owner row (English name only, Arabic removed)&#xA;        Dim name As String = lines(0)&#xA;        If name.Contains(&quot;|&quot;) Then name = name.Split(&quot;|&quot;c)(0)&#xA;        name = System.Text.RegularExpressions.Regex.Replace(name, &quot;[\u0600-\u06FF]+&quot;, &quot;&quot;).Trim()&#xA;&#xA;        currentRow = result.NewRow()&#xA;        currentRow(&quot;Account Name&quot;) = name&#xA;        result.Rows.Add(currentRow)&#xA;&#xA;    ElseIf currentRow IsNot Nothing Then&#xA;        ' Label/value pairs -&gt; only the 7 required columns are filled&#xA;        For i As Integer = 0 To lines.Length - 2 Step 2&#xA;            Dim label As String = lines(i)&#xA;            If label = &quot;&quot; Then Continue For&#xA;            If map.ContainsKey(label) Then currentRow(map(label)) = lines(i + 1)&#xA;        Next&#xA;    End If&#xA;Next&#xA;&#xA;io_dt = result" DisplayName="Invoke Code-Convert the extracted owner details into data table format" sap:VirtualizedContainerService.HintSize="688,403" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+                    <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim result As New DataTable(&quot;Owners&quot;)&#xA;Dim cols() As String = {&quot;Account Name&quot;, &quot;Passport Number&quot;, &quot;Passport Expiry Date&quot;, &quot;EID Number&quot;, &quot;EID Expire Date&quot;, &quot;Date of Birth&quot;, &quot;Nationality&quot;}&#xA;For Each c As String In cols&#xA;    result.Columns.Add(c, GetType(String))&#xA;Next&#xA;&#xA;' Label in the page -&gt; column name in the DataTable&#xA;Dim map As New Dictionary(Of String, String)(StringComparer.OrdinalIgnoreCase)&#xA;map(&quot;Passport Number&quot;) = &quot;Passport Number&quot;&#xA;map(&quot;Passport Expiry Date&quot;) = &quot;Passport Expiry Date&quot;&#xA;map(&quot;EID Number&quot;) = &quot;EID Number&quot;&#xA;map(&quot;EID Expiry Date&quot;) = &quot;EID Expire Date&quot;&#xA;map(&quot;EID Expire Date&quot;) = &quot;EID Expire Date&quot;&#xA;map(&quot;Date of Birth&quot;) = &quot;Date of Birth&quot;&#xA;map(&quot;Nationality&quot;) = &quot;Nationality&quot;&#xA;&#xA;Dim currentRow As DataRow = Nothing&#xA;&#xA;For Each r As DataRow In io_dt.Rows&#xA;    Dim txt As String = &quot;&quot;&#xA;    If Not IsDBNull(r(0)) AndAlso r(0) IsNot Nothing Then txt = r(0).ToString().Trim()&#xA;&#xA;    If txt = &quot;&quot; OrElse txt.Equals(&quot;Owner Details&quot;, StringComparison.OrdinalIgnoreCase) Then Continue For&#xA;&#xA;    Dim lines() As String = txt.Split(New String() {vbCrLf, vbLf, vbCr}, StringSplitOptions.None)&#xA;    For i As Integer = 0 To lines.Length - 1&#xA;        lines(i) = lines(i).Trim()&#xA;    Next&#xA;&#xA;    ' Participant Number is still used here to recognise the details block, but it is not stored&#xA;    Dim isLabelBlock As Boolean = lines.Length &gt;= 2 AndAlso _&#xA;        (lines(0).Equals(&quot;Participant Number&quot;, StringComparison.OrdinalIgnoreCase) OrElse _&#xA;         lines(0).Equals(&quot;Shares Allocated&quot;, StringComparison.OrdinalIgnoreCase))&#xA;&#xA;    If Not isLabelBlock Then&#xA;        ' Name block -&gt; new owner row (English name only, Arabic removed)&#xA;        Dim name As String = lines(0)&#xA;        If name.Contains(&quot;|&quot;) Then name = name.Split(&quot;|&quot;c)(0)&#xA;        name = System.Text.RegularExpressions.Regex.Replace(name, &quot;[\u0600-\u06FF]+&quot;, &quot;&quot;).Trim()&#xA;&#xA;        currentRow = result.NewRow()&#xA;        currentRow(&quot;Account Name&quot;) = name&#xA;        result.Rows.Add(currentRow)&#xA;&#xA;    ElseIf currentRow IsNot Nothing Then&#xA;        ' Label/value pairs -&gt; only the 7 required columns are filled&#xA;        For i As Integer = 0 To lines.Length - 2 Step 2&#xA;            Dim label As String = lines(i)&#xA;            If label = &quot;&quot; Then Continue For&#xA;            If map.ContainsKey(label) Then currentRow(map(label)) = lines(i + 1)&#xA;        Next&#xA;    End If&#xA;Next&#xA;&#xA;io_dt = result" DisplayName="Invoke Code-Convert the extracted owner details into data table format" sap:VirtualizedContainerService.HintSize="724,403" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
                       <ui:InvokeCode.Arguments>
                         <InOutArgument x:TypeArguments="sd:DataTable" x:Key="io_dt">[dt_DLD_OwnerDetails]</InOutArgument>
                       </ui:InvokeCode.Arguments>
@@ -273,7 +275,7 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:InvokeCode>
-                    <If Condition="[in_is_JointOwnerFound]" DisplayName="If-Merge All Owners into One DT" sap:VirtualizedContainerService.HintSize="688,2031" sap2010:WorkflowViewState.IdRef="If_1">
+                    <If Condition="[in_is_JointOwnerFound]" DisplayName="If-Merge All Owners into One DT" sap:VirtualizedContainerService.HintSize="724,2031" sap2010:WorkflowViewState.IdRef="If_1">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -295,7 +297,7 @@
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
                           </ui:AddDataRow>
-                          <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{&#xA;&#x9;in_dt_JointOwner.Rows(0)(&quot;Joint Owner&quot;).ToString,&#xA;&#x9;in_JointOwnerPassportNumber,&#xA;&#x9;DateTime.ParseExact(in_JointOwnerPassportExpireDate.Trim(), {&quot;M/d/yyyy H:mm:ss&quot;, &quot;M/d/yyyy&quot;, &quot;M/d/yy H:mm:ss&quot;, &quot;d/M/yy&quot;}, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None).ToString(&quot;dd/MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture),&#xA;&#x9;DateTime.ParseExact(in_JointOwnerDateOfBirth, &quot;MM/dd/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture).ToString(&quot;dd/MM/yyyy&quot;),&#xA;&#x9;in_dt_JointOwner.Rows(0)(&quot;Nationality&quot;).ToString&#xA;}]" DataTable="[dt_OwnerDetails]" DisplayName="Add Data Row-Joint Owner" sap:VirtualizedContainerService.HintSize="416,221" sap2010:WorkflowViewState.IdRef="AddDataRow_3">
+                          <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{&#xA;&#x9;in_dt_JointOwner.Rows(0)(&quot;Joint Owner&quot;).ToString,&#xA;&#x9;in_JointOwnerPassportNumber,&#xA;&#x9;DateTime.ParseExact(in_JointOwnerPassportExpireDate.Trim(), {&quot;M/d/yyyy H:mm:ss&quot;, &quot;M/d/yyyy&quot;, &quot;M/d/yy H:mm:ss&quot;, &quot;d/M/yy&quot;}, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None).ToString(&quot;dd/MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture),&#xA;&#x9;DateTime.ParseExact(in_JointOwnerDateOfBirth.Trim(), New String() {&quot;M/d/yyyy&quot;, &quot;d-M-yyyy&quot;, &quot;yyyy-MM-dd&quot;}, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None).ToString(&quot;dd/MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture),&#xA;&#x9;in_dt_JointOwner.Rows(0)(&quot;Nationality&quot;).ToString&#xA;}]" DataTable="[dt_OwnerDetails]" DisplayName="Add Data Row-Joint Owner" sap:VirtualizedContainerService.HintSize="416,221" sap2010:WorkflowViewState.IdRef="AddDataRow_3">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -443,15 +445,15 @@
                         </Sequence>
                       </If.Else>
                     </If>
-                    <If Condition="[is_allValuesMatch AndAlso CDbl(completeDelayedSellFee) = 540.00 AndAlso CDbl(otherFee)=787.50]" DisplayName="If-Is all values matched" sap:VirtualizedContainerService.HintSize="688,5730" sap2010:WorkflowViewState.IdRef="If_2">
+                    <If Condition="[is_allValuesMatch AndAlso CDbl(completeDelayedSellFee) = 540.00 AndAlso CDbl(otherFee)=787.50]" DisplayName="If-Is all values matched" sap:VirtualizedContainerService.HintSize="724,7254" sap2010:WorkflowViewState.IdRef="If_2">
                       <If.Then>
-                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="686,4150" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="722,5674" sap2010:WorkflowViewState.IdRef="Sequence_13">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll-Check Box" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="DebuggerApi" MovementUnits="20" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                          <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll-Check Box" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="DebuggerApi" MovementUnits="20" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                             <uix:NMouseScroll.SearchedElement>
                               <uix:SearchedElement>
                                 <uix:SearchedElement.InUiElement>
@@ -469,12 +471,12 @@
                               </uix:SearchedElement>
                             </uix:NMouseScroll.SearchedElement>
                           </uix:NMouseScroll>
-                          <uix:NCheck Action="Check" DelayAfter="1" DisplayName="Check/Uncheck 'Checkbox'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,195" sap2010:WorkflowViewState.IdRef="NCheck_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                          <uix:NCheck Action="Check" DelayAfter="1" DisplayName="Check/Uncheck 'Checkbox'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,195" sap2010:WorkflowViewState.IdRef="NCheck_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                             <uix:NCheck.Target>
                               <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="MgaKMZHAjEWhdeRKyNfc4g" DesignTimeRectangle="348, 852, 24, 25" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='I confirm that all information and documents submitted are accur*' role='check box' /&gt;" Guid="0a83a991-26c9-4171-abac-9bc476b42282" InformativeScreenshot="fdc0e1a94a4b89ccd4c575f79fa7a4d9.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/eA7fScT6r0mkXwfQfetNzw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" SelectionStrategy="AA" Version="V6" WaitForReadyArgument="Complete" />
                             </uix:NCheck.Target>
                           </uix:NCheck>
-                          <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="3" DisplayName="Click 'Submit Application'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                          <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="3" DisplayName="Click 'Submit Application'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,194" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                             <uix:NClick.Target>
                               <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="YGuZUCfeaEi-VyyYIfg4IA" DesignTimeRectangle="1740, 989, 148, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Submit Application' tag='BUTTON' type='button' /&gt;" Guid="2f55f60f-d70d-43e0-905c-9343918e9ff1" InformativeScreenshot="c8cd7534e5d0eacadf31d72ee2dae4a9.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/K8RqRXNjeEeroyh4piKPjQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                             </uix:NClick.Target>
@@ -485,38 +487,80 @@
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
                           </uix:NClick>
-                          <uix:NCheckState DisplayName="Check App State 'Submit application'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,3386" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Timeout="10" Version="V5">
+                          <uix:NCheckState DisplayName="Check App State 'Submit application'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="688,4910" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Timeout="15" Version="V5">
                             <uix:NCheckState.IfExists>
-                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,1707" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                              <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="686,3231" sap2010:WorkflowViewState.IdRef="Sequence_17">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_13" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                                   <uix:NClick.Target>
                                     <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="85PeyzaZTEO-ByKusJbgiw" DesignTimeRectangle="973, 673, 71, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Submit' tag='BUTTON' type='button' /&gt;" Guid="ab28e293-3d56-45ed-9a32-939c26841b78" InformativeScreenshot="c96873096a9efc1349aa35591bb8fcbf.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/grCQ7CqPxkS1osTs96Mfaw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                                   </uix:NClick.Target>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
                                 </uix:NClick>
-                                <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="616,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
-                                <ui:UiElementExists DisplayName="Element Exists 'Procedure Number'" Exists="[is_ProcedureNumberGenerated]" sap:VirtualizedContainerService.HintSize="616,139" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
-                                  <ui:UiElementExists.Target>
-                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c47c7aaf-0a29-47da-8b75-642bf5adb31b" InformativeScreenshot="e2d862f9e4ab7f83093aea8d8506222d" Selector="&lt;webctrl tag='P' aaname='Your application reference number is*Complete Delayed Sale' /&gt;" WaitForReady="COMPLETE">
-                                      <ui:Target.TimeoutMS>
-                                        <InArgument x:TypeArguments="x:Int32" />
-                                      </ui:Target.TimeoutMS>
-                                    </ui:Target>
-                                  </ui:UiElementExists.Target>
-                                </ui:UiElementExists>
-                                <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[is_ProcedureNumberGenerated=False]" DisplayName="While-Loop Till Procedure Number Is Generated" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
-                                  <ui:InterruptibleWhile.Body>
-                                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                <uix:NCheckState DisplayName="Check App State 'Review Required'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,2977" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Timeout="15" Version="V5">
+                                  <uix:NCheckState.IfExists>
+                                    <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,1362" sap2010:WorkflowViewState.IdRef="Sequence_22">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <ui:UiElementExists DisplayName="Element Exists 'Procedure Number'" Exists="[is_ProcedureNumberGenerated]" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Back to procedure'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="TpcdPOrHhk-o0qFiR79Wkg" DesignTimeRectangle="776, 850, 384, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Back to procedure' /&gt;" Guid="68b87480-9a76-4ee5-a2c6-0b9f440c1e98" InformativeScreenshot="16e12c5957bf85b64adb3b6d9ae83127.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/QbMkwnFyXEKO-sOVZVU26w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Discard'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_10" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="gUnKf6mW206CfvfCJVYD1Q" DesignTimeRectangle="1731, 149, 103, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Discard' type='button' /&gt;" Guid="f81298e2-3ea4-44e9-b16d-5be3f4ed1aa9" InformativeScreenshot="2d8e81e3322bc76d0f2c134ace037172.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/-mSGsRBEIUKXWAQid0Ll3g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continue'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="5YakRnCKVk2QvyULw7AvOA" DesignTimeRectangle="1116, 609, 83, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Continue' tag='BUTTON' type='button' /&gt;" Guid="8c636359-1ffc-4920-921b-5e43bb2e8857" InformativeScreenshot="0f1db0301395c0d385b2c91c136b4eb3.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/JgAraDkGiE6j1k6yNlakGg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <ui:WriteCell Cell="[in_Config(&quot;CaseStatusColumnIndex&quot;).ToString + (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-update more than 1 joint owner" sap:VirtualizedContainerService.HintSize="616,279" sap2010:WorkflowViewState.IdRef="WriteCell_4" SheetName="Sheet1" Text="Failed To Submit Application" WorkbookPath="[in_Config(&quot;InputFolderPath&quot;).ToString+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
+                                      <ui:SendOutlookMail Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" UseRichTextEditor="{x:Null}" Account="[in_Config(&quot;BCCMail&quot;).ToString]" Bcc="[in_Config(&quot;BCCMail&quot;).ToString]" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Greetings,&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;This procedure cannot be submitted because a validation issue was found&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Thank you&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="616,327" sap2010:WorkflowViewState.IdRef="SendOutlookMail_3" Importance="High" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="[&quot;Title Deed | Failed To Submit Application &quot;+in_TransactionItem(&quot;Unit No.&quot;).ToString()]" TimeoutMS="120000" To="[in_Config(&quot;MailTo&quot;).ToString]" UseISConnection="False">
+                                        <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                          <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                                            <usau:BackupSlot.BackupValues>
+                                              <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                                            </usau:BackupSlot.BackupValues>
+                                          </usau:BackupSlot>
+                                        </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                        <ui:SendOutlookMail.Files>
+                                          <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                                        </ui:SendOutlookMail.Files>
+                                      </ui:SendOutlookMail>
+                                      <Throw Exception="[new BusinessRuleException(&quot;This procedure cannot be submitted because a validation issue was found&quot;)]" sap:VirtualizedContainerService.HintSize="616,114" sap2010:WorkflowViewState.IdRef="Throw_4" />
+                                    </Sequence>
+                                  </uix:NCheckState.IfExists>
+                                  <uix:NCheckState.IfNotExists>
+                                    <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,1279" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="Delay_1">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </Delay>
+                                      <ui:UiElementExists DisplayName="Element Exists 'Procedure Number'" Exists="[is_ProcedureNumberGenerated]" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
                                         <ui:UiElementExists.Target>
                                           <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c47c7aaf-0a29-47da-8b75-642bf5adb31b" InformativeScreenshot="e2d862f9e4ab7f83093aea8d8506222d" Selector="&lt;webctrl tag='P' aaname='Your application reference number is*Complete Delayed Sale' /&gt;" WaitForReady="COMPLETE">
                                             <ui:Target.TimeoutMS>
@@ -524,54 +568,89 @@
                                             </ui:Target.TimeoutMS>
                                           </ui:Target>
                                         </ui:UiElementExists.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
                                       </ui:UiElementExists>
+                                      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="[is_ProcedureNumberGenerated=False]" DisplayName="While-Loop Till Procedure Number Is Generated" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+                                        <ui:InterruptibleWhile.Body>
+                                          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,190" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <ui:UiElementExists DisplayName="Element Exists 'Procedure Number'" Exists="[is_ProcedureNumberGenerated]" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                                              <ui:UiElementExists.Target>
+                                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c47c7aaf-0a29-47da-8b75-642bf5adb31b" InformativeScreenshot="e2d862f9e4ab7f83093aea8d8506222d" Selector="&lt;webctrl tag='P' aaname='Your application reference number is*Complete Delayed Sale' /&gt;" WaitForReady="COMPLETE">
+                                                  <ui:Target.TimeoutMS>
+                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                  </ui:Target.TimeoutMS>
+                                                </ui:Target>
+                                              </ui:UiElementExists.Target>
+                                            </ui:UiElementExists>
+                                          </Sequence>
+                                        </ui:InterruptibleWhile.Body>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:InterruptibleWhile>
+                                      <uix:NGetText DisplayName="Get Text 'ProcedureNumber'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[out_ProcedureNumber]" Version="V5">
+                                        <uix:NGetText.Target>
+                                          <uix:TargetAnchorable ContentHash="WGHv9ix-QEqQgVkNHt1ZvA" DesignTimeRectangle="0, 0, 0, 0" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' aaname='Your application reference number is*Complete Delayed Sale' /&gt;" Guid="aedb5a5a-713c-416c-adb3-bb95302954a1" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/bp2poAeoR0SzbeCKk2eRsQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]" />
+                                        </uix:NGetText.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NGetText>
+                                      <Assign DisplayName="Assign-Regex Procedure Number" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:String">[out_ProcedureNumber]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Match(out_ProcedureNumber, "(?&lt;=#)\d+/\d+").Value]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Go to Home Page'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale/4862-2026-Complete%20Delayed%20Sale/successMaker" ContentHash="uiIZHewotkKJ2_BI5ImFpw" DesignTimeRectangle="662, 721, 290, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Go to Home Page' type='button' /&gt;" Guid="1443a705-eae8-425a-868d-62d35ba3288b" InformativeScreenshot="deadbf7f8f280cbce0a972909bbf5bc7.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/CKYjSctou06wEF9M93R6ew" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <ui:WriteCell Cell="[in_Config(&quot;ProcedureNumberColumnIndex&quot;).ToString + (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-Procedure Number" sap:VirtualizedContainerService.HintSize="616,279" sap2010:WorkflowViewState.IdRef="WriteCell_3" SheetName="Sheet1" Text="[out_ProcedureNumber]" WorkbookPath="[in_Config(&quot;InputFolderPath&quot;).ToString+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
+                                      <Assign DisplayName="Assign-Is Process Submitted" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Boolean">[out_is_ProcessSubmitted]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Boolean">[true]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="sf_CreateMileStoneApplicationRegistered - Invoke Workflow File (DeveloperFramework\Salesforce\sf_CreateMileStoneApplicationRegistered.xaml)" sap:VirtualizedContainerService.HintSize="616,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="DeveloperFramework\Salesforce\sf_CreateMileStoneApplicationRegistered&amp;DSR.xaml">
+                                        <ui:InvokeWorkflowFile.Arguments>
+                                          <InArgument x:TypeArguments="x:String" x:Key="in_ProcedureNumber">[out_ProcedureNumber]</InArgument>
+                                          <InArgument x:TypeArguments="sd:DataRow" x:Key="in_TransactionItem">[in_TransactionItem]</InArgument>
+                                          <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
+                                        </ui:InvokeWorkflowFile.Arguments>
+                                      </ui:InvokeWorkflowFile>
                                     </Sequence>
-                                  </ui:InterruptibleWhile.Body>
-                                  <sap:WorkflowViewStateService.ViewState>
-                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                    </scg:Dictionary>
-                                  </sap:WorkflowViewStateService.ViewState>
-                                </ui:InterruptibleWhile>
-                                <uix:NGetText DisplayName="Get Text 'ProcedureNumber'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,143" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" TextString="[out_ProcedureNumber]" Version="V5">
-                                  <uix:NGetText.Target>
-                                    <uix:TargetAnchorable ContentHash="WGHv9ix-QEqQgVkNHt1ZvA" DesignTimeRectangle="0, 0, 0, 0" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' aaname='Your application reference number is*Complete Delayed Sale' /&gt;" Guid="aedb5a5a-713c-416c-adb3-bb95302954a1" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/bp2poAeoR0SzbeCKk2eRsQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]" />
-                                  </uix:NGetText.Target>
-                                </uix:NGetText>
-                                <Assign DisplayName="Assign-Regex Procedure Number" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_3">
-                                  <Assign.To>
-                                    <OutArgument x:TypeArguments="x:String">[out_ProcedureNumber]</OutArgument>
-                                  </Assign.To>
-                                  <Assign.Value>
-                                    <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Match(out_ProcedureNumber, "(?&lt;=#)\d+/\d+").Value]</InArgument>
-                                  </Assign.Value>
-                                </Assign>
-                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Go to Home Page'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
-                                  <uix:NClick.Target>
-                                    <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale/4862-2026-Complete%20Delayed%20Sale/successMaker" ContentHash="uiIZHewotkKJ2_BI5ImFpw" DesignTimeRectangle="662, 721, 290, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Go to Home Page' type='button' /&gt;" Guid="1443a705-eae8-425a-868d-62d35ba3288b" InformativeScreenshot="deadbf7f8f280cbce0a972909bbf5bc7.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/CKYjSctou06wEF9M93R6ew" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
-                                  </uix:NClick.Target>
-                                </uix:NClick>
-                                <ui:WriteCell Cell="[in_Config(&quot;ProcedureNumberColumnIndex&quot;).ToString + (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-Procedure Number" sap:VirtualizedContainerService.HintSize="616,279" sap2010:WorkflowViewState.IdRef="WriteCell_3" SheetName="Sheet1" Text="[out_ProcedureNumber]" WorkbookPath="[in_Config(&quot;InputFolderPath&quot;).ToString+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
-                                <Assign DisplayName="Assign-Is Process Submitted" sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_1">
-                                  <Assign.To>
-                                    <OutArgument x:TypeArguments="x:Boolean">[out_is_ProcessSubmitted]</OutArgument>
-                                  </Assign.To>
-                                  <Assign.Value>
-                                    <InArgument x:TypeArguments="x:Boolean">[true]</InArgument>
-                                  </Assign.Value>
-                                </Assign>
-                                <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="sf_CreateMileStoneApplicationRegistered - Invoke Workflow File (DeveloperFramework\Salesforce\sf_CreateMileStoneApplicationRegistered.xaml)" sap:VirtualizedContainerService.HintSize="616,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="DeveloperFramework\Salesforce\sf_CreateMileStoneApplicationRegistered&amp;DSR.xaml">
-                                  <ui:InvokeWorkflowFile.Arguments>
-                                    <InArgument x:TypeArguments="x:String" x:Key="in_ProcedureNumber">[out_ProcedureNumber]</InArgument>
-                                    <InArgument x:TypeArguments="sd:DataRow" x:Key="in_TransactionItem">[in_TransactionItem]</InArgument>
-                                    <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
-                                  </ui:InvokeWorkflowFile.Arguments>
-                                </ui:InvokeWorkflowFile>
+                                  </uix:NCheckState.IfNotExists>
+                                  <uix:NCheckState.Target>
+                                    <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="TIY9T392pECbCfWW0wOweQ" DesignTimeRectangle="880, 372, 176, 42" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H2' aaname='Review Required' /&gt;" Guid="4461b7f7-383e-4ad3-af92-bc2220927346" InformativeScreenshot="c6934cf7fc4bdbe6053dbb9cc1e0d94d.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/grU36XlFC0u9hkHtStEzKw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
+                                  </uix:NCheckState.Target>
+                                </uix:NCheckState>
                               </Sequence>
                             </uix:NCheckState.IfExists>
                             <uix:NCheckState.IfNotExists>
-                              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,1343" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                              <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="686,1343" sap2010:WorkflowViewState.IdRef="Sequence_18">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -595,8 +674,8 @@
                                     <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="5YakRnCKVk2QvyULw7AvOA" DesignTimeRectangle="1116, 609, 83, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Continue' tag='BUTTON' type='button' /&gt;" Guid="8c636359-1ffc-4920-921b-5e43bb2e8857" InformativeScreenshot="0f1db0301395c0d385b2c91c136b4eb3.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/JgAraDkGiE6j1k6yNlakGg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                                   </uix:NClick.Target>
                                 </uix:NClick>
-                                <ui:WriteCell Cell="[in_CaseStatusColumnIndex + (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-update more than 1 joint owner" sap:VirtualizedContainerService.HintSize="616,279" sap2010:WorkflowViewState.IdRef="WriteCell_2" SheetName="Sheet1" Text="Failed To Submit Application" WorkbookPath="[&quot;C:\Users\SalesBot\Desktop\LAPBOT\Sales_OPS\Title Deed\Input\&quot;+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
-                                <ui:SendOutlookMail Account="{x:Null}" Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Bcc="[in_Config(&quot;BCCMail&quot;).ToString]" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Greetings,&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Failed To Submit Application Procedure Number Not Found&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Thank you&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="616,327" sap2010:WorkflowViewState.IdRef="SendOutlookMail_1" Importance="High" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="[&quot;Title Deed | Failed To Submit Application &quot;+in_TransactionItem(&quot;Unit No.&quot;).ToString()]" To="[in_Config(&quot;MailTo&quot;).ToString]" UseISConnection="False">
+                                <ui:WriteCell Cell="[in_Config(&quot;CaseStatusColumnIndex&quot;).ToString + (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-update more than 1 joint owner" sap:VirtualizedContainerService.HintSize="616,279" sap2010:WorkflowViewState.IdRef="WriteCell_2" SheetName="Sheet1" Text="Failed To Submit Application" WorkbookPath="[in_Config(&quot;InputFolderPath&quot;).ToString+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
+                                <ui:SendOutlookMail Cc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" UseRichTextEditor="{x:Null}" Account="[in_Config(&quot;BCCMail&quot;).ToString]" Bcc="[in_Config(&quot;BCCMail&quot;).ToString]" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Greetings,&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Failed To Submit Application Procedure Number Not Found&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Thank you&lt;/SPAN&gt;&lt;/P&gt;&quot;)]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="616,327" sap2010:WorkflowViewState.IdRef="SendOutlookMail_1" Importance="High" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="[&quot;Title Deed | Failed To Submit Application &quot;+in_TransactionItem(&quot;Unit No.&quot;).ToString()]" TimeoutMS="120000" To="[in_Config(&quot;MailTo&quot;).ToString]" UseISConnection="False">
                                   <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
                                     <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
                                       <usau:BackupSlot.BackupValues>
@@ -624,26 +703,26 @@
                         </Sequence>
                       </If.Then>
                       <If.Else>
-                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="686,1418" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="722,1418" sap2010:WorkflowViewState.IdRef="Sequence_14">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Discard'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                          <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Discard'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                             <uix:NClick.Target>
                               <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="gUnKf6mW206CfvfCJVYD1Q" DesignTimeRectangle="1731, 149, 103, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Discard' type='button' /&gt;" Guid="f81298e2-3ea4-44e9-b16d-5be3f4ed1aa9" InformativeScreenshot="2d8e81e3322bc76d0f2c134ace037172.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/-mSGsRBEIUKXWAQid0Ll3g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                             </uix:NClick.Target>
                           </uix:NClick>
-                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continue'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continue'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="688,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="47a27d81-34e4-4114-98a9-47a706fc50c4" Version="V5">
                             <uix:NClick.Target>
                               <uix:TargetAnchorable BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" ContentHash="5YakRnCKVk2QvyULw7AvOA" DesignTimeRectangle="1116, 609, 83, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Continue' tag='BUTTON' type='button' /&gt;" Guid="8c636359-1ffc-4920-921b-5e43bb2e8857" InformativeScreenshot="0f1db0301395c0d385b2c91c136b4eb3.jpg" IsResponsive="True" Reference="8BpuFSLbfU-l7uzrMDPDhA/JgAraDkGiE6j1k6yNlakGg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete" />
                             </uix:NClick.Target>
                           </uix:NClick>
-                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="652,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Error" Message="[&quot;Owner Details Not Matching &quot;+mismatchStatus]" />
-                          <ui:WriteCell Cell="[in_Config(&quot;CaseStatusColumnIndex&quot;).ToString+ (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-update more than 1 joint owner" sap:VirtualizedContainerService.HintSize="652,279" sap2010:WorkflowViewState.IdRef="WriteCell_1" SheetName="Sheet1" Text="[If (CDbl(completeDelayedSellFee) = 540.00 AndAlso CDbl(otherFee)=787.50, &quot;Owner Details Not Matching: &quot;+mismatchStatus,&quot;Owner Details Not Matching Or Fee Missmatch&quot;)]" WorkbookPath="[&quot;C:\Users\SalesBot\Desktop\LAPBOT\Sales_OPS\Title Deed\Input\&quot;+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
-                          <Assign DisplayName="Assign-Is Process Submitted" sap:VirtualizedContainerService.HintSize="652,175" sap2010:WorkflowViewState.IdRef="Assign_4">
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="688,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Error" Message="[&quot;Owner Details Not Matching &quot;+mismatchStatus]" />
+                          <ui:WriteCell Cell="[in_Config(&quot;CaseStatusColumnIndex&quot;).ToString+ (in_TransactionNumber + 1).ToString()]" DisplayName="Write Cell Workbook-update more than 1 joint owner" sap:VirtualizedContainerService.HintSize="688,279" sap2010:WorkflowViewState.IdRef="WriteCell_1" SheetName="Sheet1" Text="[If (CDbl(completeDelayedSellFee) = 540.00 AndAlso CDbl(otherFee)=787.50, &quot;Owner Details Not Matching: &quot;+mismatchStatus,&quot;Owner Details Not Matching Or Fee Missmatch&quot;)]" WorkbookPath="[in_Config(&quot;InputFolderPath&quot;).ToString+Date.Now.Year.ToString+&quot;\&quot;+Date.Now.ToString(&quot;MMMM&quot;)+&quot;\Report_TitleDeed_&quot;+Date.Now.ToString(&quot;dd-MMM-yyyy&quot;)+&quot;.xlsx&quot;]" />
+                          <Assign DisplayName="Assign-Is Process Submitted" sap:VirtualizedContainerService.HintSize="688,175" sap2010:WorkflowViewState.IdRef="Assign_4">
                             <Assign.To>
                               <OutArgument x:TypeArguments="x:Boolean">[out_is_ProcessSubmitted]</OutArgument>
                             </Assign.To>
@@ -651,7 +730,7 @@
                               <InArgument x:TypeArguments="x:Boolean">[false]</InArgument>
                             </Assign.Value>
                           </Assign>
-                          <ui:SendOutlookMail Account="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Bcc="[in_Config(&quot;BCCMail&quot;).ToString]" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Greetings,&lt;/SPAN&gt;&lt;/P&gt;&lt;/br&gt;&lt;P&gt;&lt;SPAN&gt;Details are not matching please refer to below&lt;/SPAN&gt;&lt;/P&gt;&lt;/br&gt;&lt;P&gt;&lt;SPAN&gt;{0}&lt;/SPAN&gt;&lt;/P&gt;,&lt;br&gt;&lt;P&gt;&lt;SPAN&gt;Thank you&lt;/SPAN&gt;&lt;/P&gt;&quot;,mismatchStatus)]" Cc="[in_Config(&quot;CCMail&quot;).ToString]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="652,227" sap2010:WorkflowViewState.IdRef="SendOutlookMail_2" Importance="High" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="[&quot;Title Deed | Details Mismatch &quot;+in_TransactionItem(&quot;Unit No.&quot;).ToString()]" To="[in_Config(&quot;MailTo&quot;).ToString]" UseISConnection="False">
+                          <ui:SendOutlookMail ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" UseRichTextEditor="{x:Null}" Account="[in_Config(&quot;BCCMail&quot;).ToString]" Bcc="[in_Config(&quot;BCCMail&quot;).ToString]" Body="[string.Format(&quot;&lt;P&gt;&lt;SPAN&gt;Greetings,&lt;/SPAN&gt;&lt;/P&gt;&lt;/br&gt;&lt;P&gt;&lt;SPAN&gt;Details are not matching please refer to below&lt;/SPAN&gt;&lt;/P&gt;&lt;/br&gt;&lt;P&gt;&lt;SPAN&gt;{0}&lt;/SPAN&gt;&lt;/P&gt;,&lt;br&gt;&lt;P&gt;&lt;SPAN&gt;Thank you&lt;/SPAN&gt;&lt;/P&gt;&quot;,mismatchStatus)]" Cc="[in_Config(&quot;CCMail&quot;).ToString]" ConnectionMode="LegacyConfiguration" CreatedAfterSolutionSupport="False" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="688,227" sap2010:WorkflowViewState.IdRef="SendOutlookMail_2" Importance="High" IsBodyHtml="True" IsDraft="False" Sensitivity="Normal" Subject="[&quot;Title Deed | Details Mismatch &quot;+in_TransactionItem(&quot;Unit No.&quot;).ToString()]" TimeoutMS="120000" To="[in_Config(&quot;MailTo&quot;).ToString]" UseISConnection="False">
                             <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
                               <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
                                 <usau:BackupSlot.BackupValues>
@@ -663,7 +742,7 @@
                               <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
                             </ui:SendOutlookMail.Files>
                           </ui:SendOutlookMail>
-                          <Throw Exception="[new UiPath.Core.BusinessRuleException(&quot;Details not matching&quot;)]" sap:VirtualizedContainerService.HintSize="652,114" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                          <Throw Exception="[new UiPath.Core.BusinessRuleException(&quot;Details not matching&quot;)]" sap:VirtualizedContainerService.HintSize="688,114" sap2010:WorkflowViewState.IdRef="Throw_1" />
                         </Sequence>
                       </If.Else>
                     </If>
@@ -693,14 +772,14 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
               </ActivityAction.Argument>
-              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="758,349" sap2010:WorkflowViewState.IdRef="Sequence_4">
+              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="794,349" sap2010:WorkflowViewState.IdRef="Sequence_4">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="724,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Error" Message="[exception.Message+Environment.NewLine+exception.Source]" />
-                <Throw Exception="[New SystemException(&quot;Failed To Process Case Final Payment&quot;)]" sap:VirtualizedContainerService.HintSize="724,114" sap2010:WorkflowViewState.IdRef="Throw_2" />
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="760,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Error" Message="[exception.Message+Environment.NewLine+exception.Source]" />
+                <Throw Exception="[New SystemException(&quot;Failed To Process Case Final Payment&quot;)]" sap:VirtualizedContainerService.HintSize="760,114" sap2010:WorkflowViewState.IdRef="Throw_2" />
               </Sequence>
             </ActivityAction>
           </Catch>
@@ -709,19 +788,19 @@
               <ActivityAction.Argument>
                 <DelegateInArgument x:TypeArguments="ui:BusinessRuleException" Name="exception" />
               </ActivityAction.Argument>
-              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="758,108" sap2010:WorkflowViewState.IdRef="Sequence_16">
+              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="794,108" sap2010:WorkflowViewState.IdRef="Sequence_16">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Rethrow sap:VirtualizedContainerService.HintSize="724,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+                <Rethrow sap:VirtualizedContainerService.HintSize="760,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
               </Sequence>
             </ActivityAction>
           </Catch>
         </TryCatch.Catches>
         <TryCatch.Finally>
-          <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="758,25" sap2010:WorkflowViewState.IdRef="Sequence_5">
+          <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="794,25" sap2010:WorkflowViewState.IdRef="Sequence_5">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">False</x:Boolean>
