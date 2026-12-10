@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Table-Unit No",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "eCQydZUDnUiM6PRW9f1BXA",
+  "Reference": "8BpuFSLbfU-l7uzrMDPDhA/eCQydZUDnUiM6PRW9f1BXA",
+  "ParentRef": "8BpuFSLbfU-l7uzrMDPDhA/Yy8b5o8U9UWjO9cog5WzaQ",
+  "Created": "2026-11-30T06:56:27.9052398Z",
+  "Updated": "2026-11-30T06:56:43.0271636Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

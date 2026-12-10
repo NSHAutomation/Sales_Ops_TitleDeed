@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Current milestone statu…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "WQarr1VAkk2wh-SY028ttQ",
+  "Reference": "8BpuFSLbfU-l7uzrMDPDhA/WQarr1VAkk2wh-SY028ttQ",
+  "ParentRef": "8BpuFSLbfU-l7uzrMDPDhA/Wd_itKmetEiCWw_nTkwRAA",
+  "Created": "2026-12-10T10:30:46.3460637Z",
+  "Updated": "2026-12-10T10:30:46.3460637Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

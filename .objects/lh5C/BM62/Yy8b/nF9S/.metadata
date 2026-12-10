@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Get Text Unit Number",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "nF9SYfoZn0q6vuJtwR6JXQ",
+  "Reference": "8BpuFSLbfU-l7uzrMDPDhA/nF9SYfoZn0q6vuJtwR6JXQ",
+  "ParentRef": "8BpuFSLbfU-l7uzrMDPDhA/Yy8b5o8U9UWjO9cog5WzaQ",
+  "Created": "2026-11-30T07:21:22.7791881Z",
+  "Updated": "2026-11-30T07:21:41.5817216Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
