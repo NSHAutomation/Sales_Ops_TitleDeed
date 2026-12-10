@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VLaHOqol6EqkNSNxftgIig" Reference="8BpuFSLbfU-l7uzrMDPDhA/OqZ1j9tzA0u9rxkN28_XPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="oqood2.dubailand.gov.ae/en/services/workflows/complete-delayed-sale" DesignTimeRectangle="1102, 611, 224, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="[String.Format(&quot;&lt;webctrl tag='DIV' aaname='{0} *' /&gt;&quot;, unitAlpha+ Trim(in_TransactionItem(&quot;Unit No&quot;).ToString))]" Guid="dbec92a9-c51a-4ab1-97fe-917cf8f32b31" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="a4d07077f4bf470933e0c5e09d6d8058.jpg" xmlns="">0wXXigmzk_UeUIgTtvez7gg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

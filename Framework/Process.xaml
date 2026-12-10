@@ -184,7 +184,8 @@
         r("Case Status").ToString.Trim.Equals("Failed To Submit Application", StringComparison.OrdinalIgnoreCase) OrElse
         r("Case Status").ToString.Trim.StartsWith("Owner Details Not Matching", StringComparison.OrdinalIgnoreCase) OrElse
 		r("Case Status").ToString.Trim.StartsWith("Unit Details Not Matching", StringComparison.OrdinalIgnoreCase) OrElse
-        r("Case Status").ToString.Trim.StartsWith("Title Deed Report Not Generated", StringComparison.OrdinalIgnoreCase)
+        r("Case Status").ToString.Trim.StartsWith("Title Deed Report Not Generated", StringComparison.OrdinalIgnoreCase) OrElse
+		r("Case Status").ToString.Trim.StartsWith("Skipping Case Due To Mismatch Milestone", StringComparison.OrdinalIgnoreCase)
     ))]</InArgument>
             </Assign.Value>
             <sap:WorkflowViewStateService.ViewState>

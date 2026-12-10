@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Click-Unti No Div",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "e4Aw_V70ZkGKzcm8ZazQQg",
+  "Reference": "8BpuFSLbfU-l7uzrMDPDhA/e4Aw_V70ZkGKzcm8ZazQQg",
+  "ParentRef": "8BpuFSLbfU-l7uzrMDPDhA/Yy8b5o8U9UWjO9cog5WzaQ",
+  "Created": "2026-11-30T08:00:06.7608316Z",
+  "Updated": "2026-11-30T08:01:51.3828474Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.6.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
